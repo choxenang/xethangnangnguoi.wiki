@@ -25,7 +25,8 @@ Thông tin kĩ thuật tham khảo
 * Tự trọng:  750kg/ 850kg
 * Kích thước tổng thể: 1.8x0.86x2.1m
 
-![](https://choxenang.vn/wp-content/uploads/2017/06/thang-nang-nguoi-6m-9m-10m-12m-14m-7.jpg).
+![](https://choxenang.vn/wp-content/uploads/2017/06/thang-nang-nguoi-6m-9m-10m-12m-14m-7.jpg)
+
 [Chợ xe nâng](https://choxenang.vn) chúng tôi là một trong những đơn vị chuyên về thiết bị nâng hạ, ngoài dòng xe nâng hàng thông thường, xe nâng người cũng là một trong những thế mạnh của chúng tôi. Nếu bạn đang có nhu cầu tìm hiểu về các loại xe thang nâng người hãy liên hệ ngay với chúng tôi theo thông tin bên dưới.
 - Điện thoại: 0912.39.8286
 - Email: choxenang.vn@gmail.com

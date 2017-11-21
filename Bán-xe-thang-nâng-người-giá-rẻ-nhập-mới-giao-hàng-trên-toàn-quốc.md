@@ -13,21 +13,23 @@ Tải trọng nâng: 300 kg/ 500kg
 - Thời gian nâng: 80s
 - Điện áp sử dụng: điện 380V/ 24V
 - Mới 100% - Nhập khẩu nguyên chiếc
+
 ![](https://choxenang.vn/wp-content/uploads/2017/06/thang-nang-nguoi-6m-9m-10m-12m-14m-4.jpg)
 ### 2. Thang nâng người 6m 8m 10m 12m với 1 2 trụ nâng
 Đây là một trong những dòng thang nâng mới được nghiên cứu và sản xuất, dòng xe này phát triển để phục vụ cho các công việc tháo lắp sửa chữa các thiết bị hỏng hóc trên cao. Dòng thang được thiết kế gọn nhẹ nên yêu cầu làm việc cũng hạn chế, giỏ làm việc kích thước nhỏ và tải trọng nâng giới hạn 200kg
 Thông tin kĩ thuật tham khảo
-Tải trọng nâng: 125kg/ 250kg
-Chiều cao nâng: 8m 10m 12m
-Kích thước sàn làm việc: 1.38mx0.61m
-Điện áp sử dụng: 24v
-Tự trọng:  750kg/ 850kg
-Kích thước tổng thể: 1.8x0.86x2.1m
-![](https://choxenang.vn/wp-content/uploads/2017/06/thang-nang-nguoi-6m-9m-10m-12m-14m-7.jpg)
+* Tải trọng nâng: 125kg/ 250kg
+* Chiều cao nâng: 8m 10m 12m
+* Kích thước sàn làm việc: 1.38mx0.61m
+* Điện áp sử dụng: 24v
+* Tự trọng:  750kg/ 850kg
+* Kích thước tổng thể: 1.8x0.86x2.1m
+
+![](https://choxenang.vn/wp-content/uploads/2017/06/thang-nang-nguoi-6m-9m-10m-12m-14m-7.jpg).
 [Chợ xe nâng](https://choxenang.vn) chúng tôi là một trong những đơn vị chuyên về thiết bị nâng hạ, ngoài dòng xe nâng hàng thông thường, xe nâng người cũng là một trong những thế mạnh của chúng tôi. Nếu bạn đang có nhu cầu tìm hiểu về các loại xe thang nâng người hãy liên hệ ngay với chúng tôi theo thông tin bên dưới.
-Điện thoại: 0912.39.8286
-Email: choxenang.vn@gmail.com
-Website: choxenang.vn
-Facebook: [https://vi-vn.facebook.com/thangnangnguoi.xenangnguoi/](https://vi-vn.facebook.com/thangnangnguoi.xenangnguoi/)
-Tại hà nội: KCN Ngọc Hồi, Thanh Trì, Hà Nội
-Tại Tp HCM: QL1, Bình Tân, TP HCM
+- Điện thoại: 0912.39.8286
+- Email: choxenang.vn@gmail.com
+- Website: choxenang.vn
+- Facebook: [https://vi-vn.facebook.com/thangnangnguoi.xenangnguoi/](https://vi-vn.facebook.com/thangnangnguoi.xenangnguoi/)
+- Tại hà nội: KCN Ngọc Hồi, Thanh Trì, Hà Nội
+- Tại Tp HCM: QL1, Bình Tân, TP HCM

@@ -35,4 +35,6 @@ Hiện nay, [chợ xe nâng](https://choxenang.vn/tin-tuc/) là nhà cung cấp 
 
 Chợ Xe có đầy đủ đa dạng các mẫu xe thang nâng người với đủ tải trọng và các mứcchiều cao nâng khác nhau.
 
-Mời quý khách hàng ghé thăm Chợ Xe Nâng để chọn cho mình chiếc xe thang nâng người chất lượng với mức giá hợp lý nhất. Mọi chi tiêt xin liên hệ với chúng tôi để được hỗ trợ
+Mời quý khách hàng ghé thăm Chợ Xe Nâng để chọn cho mình chiếc xe thang nâng người chất lượng với mức giá hợp lý nhất. Mọi chi tiêt xin liên hệ với chúng tôi để được hỗ trợ.
+
+Đọc thêm [tổng quan về xe nâng người](http://www.apsense.com/article/cai-nhin-tong-quan-ve-cac-loai-xe-nang-nguoi-tren-thi-truong.html).
